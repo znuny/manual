@@ -121,5 +121,5 @@ The used XSLT for the outbound mapping contains some interesting parts:
 
 .. rubric:: Links to external documentation
 
-.. [#f1] https://developers.mattermost.com/integrate/webhooks/incoming/
+.. [#f1] https://docs.mattermost.com/developers/integrate/webhooks/incoming
 

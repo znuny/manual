@@ -107,7 +107,7 @@ Default Header Table:
 
    Headers can be manually extended to support own headers, and they already support all standard headers as well for the filter criteria.
 
-List of included headers. See `this resource <https://www.iana.org/assignments/message-headers/message-headers.xhtml>`_ for more info.
+List of included headers. See `this resource <https://www.iana.org/assignments/message-headers>`_ for more info.
 
 * From
 * To
