@@ -1,5 +1,5 @@
 .. meta::
-   :description: Znuny command-line interface — discover, search and run bin/znuny.Console.pl commands, plus advanced Excel statistics formatting for shell-only tasks.
+   :description: Znuny command-line interface: discover, search and run bin/znuny.Console.pl commands, plus advanced Excel statistics formatting for shell-only tasks.
    :keywords: znuny console, znuny cli, znuny.Console.pl, command line, znuny scripts, console commands
 
 
@@ -26,6 +26,15 @@ A full list of available commands can be obtained by executing the console scrip
 You can search for a specific command by using the ``Search`` command. For example, to search for all commands related to users, you would execute:
 
 ``bin/znuny.Console.pl Search User``
+
+The commands are grouped into admin, development and maintenance commands:
+
+.. toctree::
+   :maxdepth: 1
+
+   admin
+   development
+   maintenance
 
 Most of the commands take multiple parameters and/or arguments. For detailed information on a specific command, please refer to the respective documentation page. All commands have a help option that can be accessed by executing the command with the ``--help`` parameter. For example, to get help on the ``Admin::User::Add`` command, you would execute:
 
