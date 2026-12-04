@@ -7,7 +7,7 @@
 Event Reference
 ################
 
-In this annex, you find a list of all events recorded by the system. These events appear in multiple areas of the software as a dropdown selection field, including but not limited to generic agents and a . As these.Events are not usable in all areas of the software, they are listed according to their functionality.
+In this annex, you find a list of all events recorded by the system. These events appear as a selection field in several areas, including ticket notifications, appointment notifications and Generic Agent jobs. Not every event is available in every area, so the table lists where each one can be used.
 
 Table of Events
 ***************
@@ -23,7 +23,7 @@ The table of events is for a default installation. Other events may be included 
 || ArticleCreate                      || Every time an article is created.                                                                        || :ref:`a <EventIndex FrontEnd>`, :ref:`b <EventIndex FrontEnd>` |
 ||                                    ||                                                                                                          ||                                                                |
 +-------------------------------------+-----------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
-| ArticleCustomerNotification         | Every time a customer notification is sent.                                                               | :ref:`b <EventIndex FrontEnd>`, :ref:`b <EventIndex FrontEnd>`  |
+| ArticleCustomerNotification         | Every time a customer notification is sent.                                                               | :ref:`a <EventIndex FrontEnd>`, :ref:`b <EventIndex FrontEnd>`  |
 +-------------------------------------+-----------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------+
 || ArticleUpdate                      || Not usable by an administrator.                                                                          || :ref:`a <EventIndex FrontEnd>`, :ref:`b <EventIndex FrontEnd>` |
 ||                                    ||                                                                                                          ||                                                                |
