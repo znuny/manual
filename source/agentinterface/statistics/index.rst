@@ -16,7 +16,7 @@ Statistic Overview
 
    Statistic Overview
 
-There are many statistics which are preloaded within your system. By navigating to agent statistics using the reports' menu in the navigation area, you will see.a list of these predefined stats and be able to create statistics of your own.
+There are many statistics which are preloaded within your system. By navigating to agent statistics using the reports' menu in the navigation area, you will see a list of these predefined stats and be able to create statistics of your own.
 
 1. Add
 2. Import
