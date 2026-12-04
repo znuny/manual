@@ -13,6 +13,10 @@ Using the package manager you can install many new features in the form of packa
 Package Manager
 ***************
 
+.. note::
+
+   The Package Manager opens only when ``SecureMode`` is enabled in Admin > System Configuration. The web installer enables it when the installation finishes. If the screen shows a Secure Mode message instead, enable ``SecureMode`` and deploy.
+
 .. image:: images/package_manager.png
     :alt: Package Manager Image
 

@@ -20,6 +20,10 @@ Accessing Generic Agent Management
 2. Click on **"Admin"** in the top navigation menu.
 3. Navigate to **Generic Agent**.
 
+.. note::
+
+   The Generic Agent screen opens only when ``SecureMode`` is enabled in Admin > System Configuration. The web installer enables it when the installation finishes. If the screen shows a Secure Mode message instead, enable ``SecureMode`` and deploy. Jobs that are already set up keep running either way.
+
 Filter Overview
 ***************
 The Generic Agent management interface consists of:
