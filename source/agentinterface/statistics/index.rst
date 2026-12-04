@@ -27,7 +27,7 @@ There are many statistics which are preloaded within your system. By navigating 
 
 .. important:: 
   
-  When importing and exporting statistics, IDs are used for entities. Make sure, that you change these in the YAML file, when importing into another system.
+  Statistics are exported and imported as XML files. Files exported from earlier versions can still be imported. Permission groups, queues, states, priorities and agents are written by name and matched by name on import, so they must exist with the same names on the target system. Other selections, such as types, services, SLAs and lock states, are exported as IDs. Check them after importing into another system.
 
 
 Statistic Type
