@@ -22,10 +22,10 @@ To add a **Configuration Item (CI)** in Znuny, follow these steps:
 
 3. Fill in the CI details:
 
-  - Name: *(Unique name for the CI)*
-  - Description: *(Short description of the asset)*
+  - Name: *(Name of the CI, see* :ref:`Name checks <PageNavigation itsmfeatures_cmdb_name_checks>`\ *)*
   - Deployment State: *(e.g. Planned, Production, Repair, Maintenance, Pilot, Review, Test/QA, Inactive, Retired, or Expired)*
   - Incident State: *(Operational, Warning, or Incident)*
+  - The attributes of the class, such as a description, a vendor or a model. They depend on the class definition, see :ref:`PageNavigation annexes_itsm_configurationitemdefinition_index`.
 
 4. Save and Review
 
@@ -37,28 +37,29 @@ To add a **Configuration Item (CI)** in Znuny, follow these steps:
 
     Using the ImportExport module, you can also define templates for importing and exporting
     configuration items.
+
+.. _PageNavigation itsmfeatures_cmdb_ci_number:
+
+CI Number
+*********
+
+Znuny assigns the CI number when the CI is saved for the first time. With the default number generator ``AutoIncrement`` it has the format ``SystemID.ConfigItemClassID.Counter``, for example ``1205000004``. The generator is set in ``ITSMConfigItem::NumberGenerator``.
+
+.. _PageNavigation itsmfeatures_cmdb_name_checks:
+
+Name checks
+***********
+
+By default Znuny accepts any name, including a name that another CI already has. Two settings in the System Configuration under Core > ITSMConfigItem change this:
+
+``UniqueCIName::EnableUniquenessCheck``
+    Set it to *Enabled* to reject a name that is already in use. Before you enable it, list existing duplicates with ``bin/znuny.Console.pl Admin::ITSM::Configitem::ListDuplicates``.
+``UniqueCIName::UniquenessCheckScope``
+    ``global`` (default) compares the name with every CI. ``class`` compares it only with the CIs of the same class.
+
+The setting ``ITSMConfigItem::CINameRegex`` is inactive by default. It sets a regular expression and an error message per class, so that for example all computer names have to start with a fixed prefix.
 
 Edit a Configuration Item
 *************************
 
-To edit a **Configuration Item (CI)** in Znuny, follow these steps:
-
-1. Select the CI.
-2. Choose **Edit** from the available options.
-3. Update the CI details:
-
-  - Name: *(Unique name for the CI)*
-  - Description: *(Short description of the asset)*
-  - Deployment State: *(e.g. Planned, Production, Repair, Maintenance, Pilot, Review, Test/QA, Inactive, Retired, or Expired)*
-  - Incident State: *(Operational, Warning, or Incident)*
-
-4. Save and Review
-
- - Click **Save** to store the CI in the CMDB.
- - Review the details to ensure everything is correct.
- - Link the CI to **incidents, problems, or changes** as needed.
-
-.. note::
-
-    Using the ImportExport module, you can also define templates for importing and exporting
-    configuration items.
+To edit a CI, see :ref:`PageNavigation itsmfeatures_configurationmanagement_update_ci`.

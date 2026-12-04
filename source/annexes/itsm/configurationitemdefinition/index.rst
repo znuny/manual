@@ -7,7 +7,7 @@
 Configuration Item Definitions
 ##############################
 
-In Znuny's ITSM Configuration Management, defining a **Configuration Item (CI) Class** involves specifying various elements that determine the structure and behavior of the CI. These elements are defined using a YAML-based configuration. Here's a breakdown of the possible definition elements:
+In Znuny's ITSM Configuration Management, defining a **Configuration Item (CI) Class** involves specifying various elements that determine the structure and behavior of the CI. These elements are defined using a YAML-based configuration. Here's a breakdown of the possible definition elements. To create the class itself and open its definition for editing, see :ref:`PageNavigation itsmfeatures_configurationmanagement_add_class`.
 
 Base Options
 ************
@@ -72,6 +72,15 @@ Input
       MaxLength: 100
       Required: 1
 
+Required
+========
+
+- **Description**: Makes the field mandatory. Set it inside ``Input``, next to ``Type``. The edit form asks the agent to fill the field in before saving.
+- **Values**:
+  - ``1``: Required
+  - ``0``: Optional (default)
+- **Example**: see the ``Motivation`` attribute above.
+
 Count of Options
 ================
 
@@ -135,6 +144,28 @@ Sub
       CountMin: 0
       CountMax: 20
       CountDefault: 0
+
+SuppressVersionAdd
+==================
+
+- **Description**: Every change to a CI normally creates a new version. Set ``SuppressVersionAdd`` on an attribute that changes often, such as a "last seen" date written by a script, to keep those changes out of the version history. It is set on the attribute itself, at the same level as ``Key`` and ``Name``, not inside ``Input``.
+- **Values**:
+  - ``UpdateLastVersion``: the new value is written into the current version and no new version is created.
+  - ``Ignore``: the change creates no new version and the new value is not stored.
+- **Example**:
+
+.. code-block:: yaml
+
+  ---
+  - Key: LastSeen
+    Name: Last seen
+    SuppressVersionAdd: UpdateLastVersion
+    Input:
+      Type: DateTime
+
+.. note::
+
+  The option only applies when nothing else changed. If the CI name, the deployment state, the incident state or the definition changes in the same save, or any other attribute without this option changes, a new version is created as usual.
 
 Available Input Types
 *********************
@@ -228,6 +259,16 @@ Date
     Input:
       Type: Date
 
+Date Options
+~~~~~~~~~~~~
+
+**YearPeriodPast**
+  How many years before the current year can be selected. Default is ``10``.
+**YearPeriodFuture**
+  How many years after the current year can be selected. Default is ``10``.
+**ValueDefault**
+  The date that is preselected for a new CI, in the format ``YYYY-MM-DD``.
+
 DateTime
 ========
 
@@ -241,6 +282,11 @@ DateTime
     Name: Next planned downtime
     Input:
       Type: DateTime
+
+DateTime Options
+~~~~~~~~~~~~~~~~
+
+``DateTime`` supports ``YearPeriodPast`` and ``YearPeriodFuture`` like ``Date``. ``ValueDefault`` uses the format ``YYYY-MM-DD HH:MM``.
 
 GeneralCatalog
 ==============
@@ -257,6 +303,16 @@ GeneralCatalog
       Type: GeneralCatalog
       Class: ITSM::ConfigItem::Roomtypes
       Required: 1
+
+GeneralCatalog Options
+~~~~~~~~~~~~~~~~~~~~~~
+
+**Class**
+  The name of the General Catalog class that provides the list entries.
+**Translation**
+  ``1`` translates the entries of the list. Default is ``0``.
+**ValueDefault**
+  The name of the entry that is preselected for a new CI.
 
 Integer
 =======
@@ -275,6 +331,16 @@ Integer
       ValueMax: 6
       ValueDefault: 2
       Required: 1
+
+Integer Options
+~~~~~~~~~~~~~~~
+
+**ValueMin**
+  The lowest number in the list.
+**ValueMax**
+  The highest number in the list.
+**ValueDefault**
+  The number that is preselected for a new CI. A value outside ``ValueMin`` and ``ValueMax`` is ignored.
 
 Dummy
 =====
@@ -384,6 +450,36 @@ Text
     Input:
       Type: Text
 
+Text Options
+~~~~~~~~~~~~
+
+**MaxLength**
+  The maximum number of characters that can be entered.
+**ValueDefault**
+  The text that is entered when a new CI is created.
+**Translation**
+  ``1`` translates the stored text when it is shown. Default is ``0``.
+**RegEx**
+  A regular expression that the entered text must match. The check only runs when the field is not empty. The expression is not anchored, so ``^`` and ``$`` are needed to match the whole text. White space in the expression is ignored, use ``\s`` or ``[ ]`` to match a space.
+**RegExErrorMessage**
+  The error message shown when the text does not match ``RegEx``. The message can be translated.
+
+.. code-block:: yaml
+
+  ---
+  - Key: InventoryNumber
+    Name: Inventory number
+    Searchable: 1
+    Input:
+      Type: Text
+      MaxLength: 12
+      RegEx: ^INV-\d{8}$
+      RegExErrorMessage: The inventory number must look like INV-12345678.
+
+.. note::
+
+  The text field has a fixed width, so a ``Size`` option has no effect on ``Text``. The CI type uses it for the width of its search field.
+
 TextArea
 ========
 
@@ -398,6 +494,16 @@ TextArea
     Searchable: 0
     Input:
       Type: TextArea
+
+TextArea Options
+~~~~~~~~~~~~~~~~
+
+``TextArea`` supports ``ValueDefault``, ``Translation``, ``RegEx`` and ``RegExErrorMessage`` like ``Text``, and these two options for the size of the box:
+
+**Cols**
+  The width of the box in characters. Default is ``58``.
+**Rows**
+  The height of the box in lines. Default is ``10``.
 
 TextLink
 ========

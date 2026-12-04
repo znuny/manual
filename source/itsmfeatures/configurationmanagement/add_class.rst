@@ -1,5 +1,5 @@
 .. meta::
-   :description: Create a new Configuration Item class in Znuny via General Catalog, then define its attribute structure as YAML under Admin → Config Items.
+   :description: Create a new Configuration Item class in Znuny via General Catalog, then define its attribute structure as YAML under Admin > Config Items.
    :keywords: znuny ci class, add configuration item class, general catalog, itsm::configitem::class, ci definition yaml
 
 .. _PageNavigation itsmfeatures_configurationmanagement_add_class:
@@ -33,7 +33,7 @@ In **Znuny ITSM**, **Configuration Item (CI) Classes** are managed through the *
 
 3. Define the CI Class Structure
 
-  - After adding the new class, navigate to **Admin → Config Items**.
+  - After adding the new class, navigate to **Admin > Config Items**.
   - Select your newly created CI Class from the list.
   - Click on **'Change class definition'**.
   - Define the structure of your CI Class using **YAML** format. This includes specifying attributes and their data types. For example:
@@ -66,3 +66,8 @@ In **Znuny ITSM**, **Configuration Item (CI) Classes** are managed through the *
     This structure defines attributes like Vendor, Model, and Description for the CI Class. See :ref:`PageNavigation annexes_itsm_configurationitemdefinition_index` for the full reference of available attribute options and input types.
 
 4. After defining the structure, click **'Save'** to apply the changes.
+
+.. seealso::
+
+    - :ref:`PageNavigation annexes_itsm_configurationitemdefinition_index`: all attribute options and input types.
+    - :ref:`PageNavigation itsmfeatures_configurationmanagement_add_ci`: creating CIs, the CI number and the name checks.

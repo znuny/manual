@@ -60,7 +60,7 @@ In the **CI Menu**, you have several actions:
 
 - **BACK** - Return to the CI list.
 - **HISTORY** - View all changes made to this CI.
-- **EDIT** - Modify details such as the vendor, description, or state. (RW permissions required)
+- **EDIT** - Modify details such as the vendor, description, or state. (RW permissions required, see :ref:`PageNavigation itsmfeatures_configurationmanagement_add_class` for the class permission group)
 - **PRINT** - Generate a printable version of this CI.
 - **LINK** - Create relationships with other CIs.
 - **DUPLICATE** - Clone this CI for quick creation of a similar one. (RW permissions required)

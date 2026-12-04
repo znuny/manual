@@ -27,28 +27,35 @@ Below the filters, you'll see a table listing your Configuration Items. Each row
 What Each Column Means
 ======================
 
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| Label                      | Description                                                                                          |
-+============================+======================================================================================================+
-| **Incident State**         | Shows if the item is working fine or has an issue. A green indicator means it's running smoothly.    |
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| **Deployment State**       | Tells you if the item is in use, being tested, or retired.                                           |
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| **Config Item #**          | A unique ID for tracking this item in the system.                                                    |
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| **Name**                   | The name of the item (e.g. a **10GB Network Switch**).                                               |
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| **Current Incident State** | Shows if the item is operational or has a problem.                                                   |
-+----------------------------+------------------------------------------------------------------------------------------------------+
-| **Last changed**           | The last time this item's status was updated.                                                        |
-+----------------------------+------------------------------------------------------------------------------------------------------+
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| Label                           | Description                                                                                          |
++=================================+======================================================================================================+
+| **Incident State**              | A colored bar for the current incident state of the item. Green means operational.                   |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Deployment State**            | A colored bar for the deployment state, for example in use, being tested, or retired.                |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Config Item #**               | The number of the item. It is assigned automatically, see                                            |
+|                                 | :ref:`PageNavigation itsmfeatures_cmdb_ci_number`.                                                   |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Name**                        | The name of the item (e.g. a **10GB Network Switch**).                                               |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Class**                       | The class of the item, for example Hardware.                                                         |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Deployment State** (text)     | The name of the deployment state, for example Production.                                            |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Current Incident State**      | The name of the incident state, for example Operational.                                             |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Current Incident State Type** | The type of the incident state: operational, warning or incident.                                    |
++---------------------------------+------------------------------------------------------------------------------------------------------+
+| **Last changed**                | The time of the last change to the item.                                                             |
++---------------------------------+------------------------------------------------------------------------------------------------------+
 
 What Can You Do Here
 ====================
 
 1. **Check the status of IT assets** - See if everything is working properly.
 2. **Sort and filter CIs** - Quickly find what you're looking for.
-3. **Select items for bulk actions** - If you need to update multiple items at once.
+3. **Select items for bulk actions** - If you need to update multiple items at once. The bulk feature is on by default. An administrator can turn it off with ``ITSMConfigItem::Frontend::BulkFeature`` or limit it to some groups with ``ITSMConfigItem::Frontend::BulkFeatureGroup``.
 4. **Customize columns** - Adjust the view to show only the information you need.
 
 You can change the number of CIs viewable per page by clicking the gear icon in the top right
