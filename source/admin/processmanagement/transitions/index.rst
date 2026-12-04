@@ -1,5 +1,5 @@
 .. meta::
-   :description: Define Znuny process transitions — match ticket data against string, regular expression or validation modules to advance a workflow and trigger transition actions.
+   :description: Define Znuny process transitions: match ticket data against string, regular expression or validation modules to advance a workflow and trigger transition actions.
    :keywords: process transitions, znuny workflow, transition conditions, string match, regex match, transition validation, ticket data conditions
 
 .. _PageNavigation processmanagement_transitions:
@@ -16,7 +16,7 @@ The ticket data (entered in the Name field) is compared to the string in the val
 
 .. versionadded:: 7.5.1
 
-    If a transition action changes ticket data in the same request, e.g. a dynamic field set by a web service invoker, the next transition can be evaluated immediately. ``Process::Transition::MaxTransitionsPerRequest`` defines how many transitions are evaluated for one ticket in a single request (``1`` to ``99``, default ``1``). With a higher value, a cyclic process runs until the limit on every ticket update. Reaching the limit writes a notice to the system log.
+    If a transition action changes ticket data in the same request, e.g. a dynamic field set by a web service invoker, the next transition can be evaluated immediately. ``Process::Transition::MaxTransitionsPerRequest`` defines how many transitions are evaluated for one ticket in a single request (``1`` to ``99``, default ``1``). With a higher value, a cyclic process runs until the limit on every ticket update. See :ref:`PageNavigation processmanagement_transitions_consecutive`.
 
 Common Ticket Data for Comparison:
 
@@ -94,3 +94,4 @@ More on conditions:
    :maxdepth: 2
 
    conditions/index
+   consecutive/index
