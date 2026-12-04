@@ -345,3 +345,11 @@ Managing Time Zones
    :maxdepth: 2
 
    timezones/index
+
+Working Hours and Calendars
+===========================
+
+.. toctree::
+   :maxdepth: 2
+
+   workinghours/index

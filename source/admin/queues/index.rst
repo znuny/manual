@@ -25,7 +25,7 @@ Queues are the basis for working with teams in Znuny. Queues contain tickets and
 14. Choose the default signing key (optional)
 15. Choose the standard salutation
 16. Choose the standard signature 
-17. Select the system calendar for escalation calculation (see ``TimeWorkingHours``)
+17. Select the calendar for escalation calculation (see :ref:`PageNavigation admin_systemconfiguration_workinghours_index`)
 18. Set the valid state
 19. Add a comment (optional)
 20. Save changes (optional)

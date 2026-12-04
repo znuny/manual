@@ -67,7 +67,7 @@ Cron scheduling, represented as follows, will be always run according to the sys
 System Calendars
 ****************
 
-Each system calendar can be configured to use an individual time zone. This allows each of the calendars working hours to properly compute the escalation based on its calendar working hours and holidays.
+Each system calendar can be configured to use an individual time zone. This allows each of the calendars working hours to properly compute the escalation based on its calendar working hours and holidays. See :ref:`PageNavigation admin_systemconfiguration_workinghours_index`.
 
 Example Setup
 *************

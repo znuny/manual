@@ -27,7 +27,7 @@ There are three escalations types in Znuny:
 - **Update Time**: The maximum allowed time between updates or replies.
 - **Solution Time**: The total time allowed to resolve the ticket.
 
-These are set within the service level agreement or in the :ref:`queue settings <pagenavigation admin_queues_index>` directly.
+These are set within the service level agreement or in the :ref:`queue settings <pagenavigation admin_queues_index>` directly. Only working hours count towards these times, see :ref:`PageNavigation admin_systemconfiguration_workinghours_index`.
 
 Escalation Events
 ==================

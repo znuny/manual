@@ -25,4 +25,4 @@ The pending date is pre-filled with the current time plus ``Ticket::Frontend::Pe
 
 .. versionadded:: 7.5.1
 
-    If ``TimePendingSkipUnavailableDays`` is enabled, the default pending date skips holidays and days without working hours. The settings ``TimePendingSkipUnavailableDays::Calendar1`` to ``TimePendingSkipUnavailableDays::Calendar9`` do the same for tickets that use one of the system calendars, e.g. through their queue. These settings are disabled by default.
+    If ``TimePendingSkipUnavailableDays`` is enabled, the default pending date skips holidays and days without working hours. The settings ``TimePendingSkipUnavailableDays::Calendar1`` to ``TimePendingSkipUnavailableDays::Calendar9`` do the same for tickets that use one of the system calendars, e.g. through their queue. These settings are disabled by default. See :ref:`PageNavigation admin_systemconfiguration_workinghours_pending`.

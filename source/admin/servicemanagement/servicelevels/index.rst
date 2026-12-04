@@ -34,4 +34,4 @@ Comments
 
 .. important::
 
-    If no calendar is set, no calendar is applied by the escalation calculation. This results in a 24*7*365 calendar.
+    If no calendar is selected, the escalation times are counted in the default calendar (``TimeWorkingHours``), even if the ticket's queue has its own calendar. See :ref:`PageNavigation admin_systemconfiguration_workinghours_index`.
