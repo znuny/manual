@@ -17,7 +17,7 @@ This screen provides detailed information about a specific Configuration Item (C
 What You Can See Here
 =====================
 
-The page is displaying details for **Switch 10 GB**, a hardware item with the unique ID **6982300001**.
+The page is displaying details for **Switch 10 GB**, a hardware item with the unique ID **2323000003**.
 
 Main Sections
 =============
