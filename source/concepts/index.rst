@@ -12,14 +12,11 @@ There are many basic concepts that you need to understand in order to work with 
     :maxdepth: 2
     
     articles/index
-    customers/index
     email/index
     escalation/index
-    groups/index
     highavailability/index
     locking/index
-    owner/index
-    participants/index
+    people/index
     priorities/index
     queues/index
     states/index
