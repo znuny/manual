@@ -18,6 +18,7 @@ List of annexes.
    event_reference/index
    entity_management/index
    entity_types/index
+   ticket_number_generators/index
    external_ticket_numbers/index
    navigation/index
    placeholders/index
