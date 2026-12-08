@@ -8,8 +8,10 @@ Viewing Tickets
 
 When viewing a ticket, the customer user has access to the basic ticket data and dynamic fields, based on the configuration.
 
-.. image:: images/customer_ticket_zoom.png
-    :alt: Customer User Message
+.. figure:: images/customer_ticket_zoom.png
+    :alt: Image customer_ticket_zoom
+
+    Ticket zoom in the customer interface.
 
 - Ticket number
 - State

@@ -12,6 +12,7 @@ Maintenance Overview
 ********************
 
 .. figure:: images/system_maintenance_overview.PNG
+    :alt: Image system_maintenance_overview
 
     System Maintenance Overview
 
@@ -26,6 +27,7 @@ Maintenance Window Settings
 ***************************
 
 .. figure:: images/system_maintenance_add.PNG
+    :alt: Image system_maintenance_add
 
     System Maintenance Item
 
@@ -69,8 +71,9 @@ for editing and scroll to the bottom section. Here you can choose to end all act
 for your own.
 
 .. figure:: images/system_maintenance_session_management.PNG
+    :alt: Image system_maintenance_session_management
 
-    Session Management
+    Manage Sessions in the system maintenance window, listing agent and customer sessions.
 
 User Notifications
 ******************

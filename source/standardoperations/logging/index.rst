@@ -82,6 +82,7 @@ Additionally, an email article shows a *Message Log* link in the article actions
 
 
 .. figure:: images/link_to_comm_log.png
+    :alt: Image link_to_comm_log
 
     Link in Article to Communication Log
 
@@ -89,6 +90,7 @@ Overview
 ========
 
 .. figure:: images/communication_log_overview.png
+   :alt: Image communication_log_overview
 
    Communication Log Overview
 
@@ -194,6 +196,7 @@ system log, the order of log levels is: 'debug', 'info', 'notice' and 'error'. T
 3. Select **Debugger** from the Actions block in the left sidebar.
 
 .. figure:: images/webservice_debug_overview.PNG
+   :alt: Image webservice_debug_overview
 
    Web Service Debugger Overview
 

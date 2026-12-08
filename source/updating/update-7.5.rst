@@ -42,9 +42,9 @@ Before the update can be started we need to perform some tasks to prepare the up
 You should or should have entered a scheduled maintenance time period in the admin area. Login as your admin user, select the active maintenance window and kill all sessions but your own. Now only administrators can login.
 
 .. figure:: images/kill_sessions.png
-	:alt: Maintenance Session Managment
+    :alt: Image kill_sessions
 
-	Maintenance Session Managment
+    Scheduled maintenance and the Manage Sessions button that ends all other sessions.
 
 
 Create a backup of the database, the application and all data, especially the attachments.

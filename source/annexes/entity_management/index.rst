@@ -46,7 +46,10 @@ We will not create screenshots for each entity and their management, unless nece
 
 Wherever entities can only be invalidated, you have the option to show valid on show all.
 
-.. image:: images/show_valid.png
+.. figure:: images/show_valid.png
+   :alt: Image show_valid
+
+   Customer Management list with an invalid-temporarily entry, before and after using Show Valid.
 
 .. note:: All non entity system settings and configurations are found in the :ref:`pagenavigation admin_index_systemconfiguration` tool.
 

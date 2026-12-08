@@ -10,7 +10,7 @@ Viewing a CI
 This screen provides detailed information about a specific Configuration Item (CI) in the CMDB (Configuration Management Database). Here, you can view, edit, track changes, and manage the lifecycle of the selected CI.
 
 .. figure:: images/ci_view.PNG
-   :alt: Configuration Item detail screen showing status information, version history and technical attributes
+   :alt: Image ci_view
 
    Viewing a CI
 
