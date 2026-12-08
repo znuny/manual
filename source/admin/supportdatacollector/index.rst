@@ -53,8 +53,8 @@ Webserver
 Znuny
    Application-level checks including daemon status, FQDN configuration, default user and password status, email queue depth, spool mail count, article search index state, communication log account health, session configuration, package deployment integrity, and a list of installed packages.
 
-.. image:: images/sdc_znuny_section.jpg
-   :alt: Operating System group showing disk partitions, Perl modules, and system load
+.. image:: images/sdc_znuny_section.png
+   :alt: Znuny group showing configuration settings and daemon status
 
 Use the **search bar** at the top of the content area to filter by check name across all groups.
 
