@@ -14,8 +14,10 @@ Agent Dashboard
 The first view an agent has is the dashboard. On the dashboard, there are widgets which can be configured individually for each user.
 
 
-.. image:: images/full_dashboard.png
-    :alt: Full Dashboard Image
+.. figure:: images/full_dashboard.png
+   :alt: Image full_dashboard
+
+   The agent dashboard with all default widgets.
 
 Widgets can be rearranged by dragging and dropping using the widget title. There are large (left) and small (right) widgets.
 
@@ -30,8 +32,10 @@ Dashboard Focus
    Dashboard Focus
 
 
-.. image:: images/dashlet_focus.png
-   :alt:  Dashboard Buttons Image
+.. figure:: images/dashlet_focus.png
+   :alt: Image dashlet_focus
+
+   The buttons at the top of the dashboard focus the view on one widget.
 
 
 It is possible to focus on just one dashboard module, by clicking on one of the dashboard module names at the top.
@@ -48,8 +52,10 @@ You may see some or all of the default modules as configured. Here is a list of 
 
 Widgets can be activated or deactivated by opening the settings on the top right-hand side of the screen.
 
-.. image:: images/widget_settings.gif
-    :alt: Widget Settings Screen Image
+.. figure:: images/widget_settings.gif
+   :alt: Image widget_settings
+
+   Removing a widget in the Settings widget of the dashboard and saving the change.
 
 Widget filters
 ==============
@@ -106,8 +112,10 @@ Customer Information Center
 
 The **Customer Information Center** gives you access to all customer user data and tickets for an individual customer. 
 
-.. image:: images/customer_information_center_overview.png
-    :alt: Customer User Information Center Image
+.. figure:: images/customer_information_center_overview.png
+   :alt: Image customer_information_center_overview
+
+   The Customer Information Center for a customer user with open tickets.
 
 A user can create tickets for our customer user directly from this screen and additionally add customer users to the customer via this screen.
 

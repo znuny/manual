@@ -42,9 +42,11 @@ Shows the last viewed objects, when you click the avatar icon.
 
 .. note:: You may need to log out and log in again, after you change the settings. 
 
-.. image:: images/avatar.png
-         :alt: avatar
-         :width: 50%
+.. figure:: images/avatar.png
+   :alt: Image avatar
+   :width: 40%
+
+   Last viewed objects in the avatar menu.
 
 
 
@@ -52,17 +54,21 @@ Shows the last viewed objects, when you click the avatar icon.
 
 Shows a menu bar right above the menu bar.
 
-.. image:: images/menubar.png
-         :alt: menu bar
-         :width: 50%
+.. figure:: images/menubar.png
+   :alt: Image menubar
+   :width: 100%
+
+   Last viewed objects in a bar below the menu bar.
 
 **Tool Bar**
 
 Shows a separate toolbar next to the avatar.
 
-.. image:: images/toolbar.png
-         :alt: toolbar
-         :width: 50%
+.. figure:: images/toolbar.png
+   :alt: Image toolbar
+   :width: 100%
+
+   Last viewed objects in the tool bar.
 
 
 **Available objects**:

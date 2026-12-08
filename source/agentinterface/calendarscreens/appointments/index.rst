@@ -36,8 +36,10 @@ Never
 Relative period
     This setting creates a ticket relative to the appointment start and end settings.
 
-.. image:: images/AppointmentMaskCreationRelativeDate.png
-    :alt: Appointment Mask
+.. figure:: images/AppointmentMaskCreationRelativeDate.png
+   :alt: Image AppointmentMaskCreationRelativeDate
+
+   Ticket creation 30 minutes before the appointment starts.
 
 Time
     Choosing **relative period** shows this field. 

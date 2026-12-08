@@ -11,8 +11,10 @@ There are some settings every user can and should make. This page discusses them
 
 Click on the personal image to access the personal settings menu.
 
-.. image:: images/personal_menu.png
-    :alt: Personal Menu Image
+.. figure:: images/personal_menu.png
+   :alt: Image personal_menu
+
+   The personal menu behind the avatar icon.
 
 .. note::
 

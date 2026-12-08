@@ -8,8 +8,10 @@ Activity Notifications
 
 The new activity menu in as additional option to receive notifications. In the :ref:`personal settings <PageNavigation agentinterface_personalsettings_index>`.
 
-.. image:: images/activity_menu.png
-   :alt:  Activity Menu Image
+.. figure:: images/activity_menu.png
+   :alt: Image activity_menu
+
+   The activity menu with two new notifications. The numbers match the list below.
 
 The activity menu offers you the opportunity to receive notifications directly in the frontend. Usage is as follows
 
