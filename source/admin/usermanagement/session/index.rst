@@ -44,7 +44,7 @@ Session Detail
 
 Click the session ID link to open the detail view for that session. The detail view displays all data stored in the session record, including login time, last page visited, user identity fields, and any preference values cached in the session.
 
-.. image:: images/session_detail.jpg
+.. image:: images/session_detail.png
    :alt: Session detail view showing key-value session data for a single user
 
 Useful fields in the detail view:

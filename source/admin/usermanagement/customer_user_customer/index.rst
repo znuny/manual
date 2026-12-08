@@ -49,20 +49,20 @@ Navigate to **Admin → Customer Users ↔ Customers**. Search for a customer
 user by name or use ``*`` to list all. Click the user to open their company
 assignment page.
 
-.. image:: images/customer_user_customer_overview.jpg
+.. image:: images/customer_user_customer_overview.png
    :alt: Company assignment page for customer user Michael Torres — Globex Ltd available but not yet linked
 
 Tick the checkbox next to each company you want to add, then click
 **Save and finish** or **Save**.
 
-.. image:: images/customer_user_customer_assign_company.jpg
+.. image:: images/customer_user_customer_assign_company.png
    :alt: Globex Ltd checked as additional company for Michael Torres
 
 The same relation can be managed from the **company side**: click
 **Customers** in the sidebar, search for a customer company, and assign
 or remove individual customer users from there.
 
-.. image:: images/customer_user_customer_assign_user.jpg
+.. image:: images/customer_user_customer_assign_user.png
    :alt: Globex Ltd customer view showing Michael Torres as a linked customer user
 
 - Selecting from the **customer user side** shows all companies and lets
