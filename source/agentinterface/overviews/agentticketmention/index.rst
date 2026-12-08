@@ -5,10 +5,14 @@
 View Mentions
 *************
 
+To learn how to mention a user or group in a ticket, see :ref:`Mention Someone <PageNavigation_agentinterface_ticketviews_agentticketactioncommon_mentions>`.
+
 View your mentions, by clicking on the mention icon in the Personal Views toolbar.
 
-.. image:: images/agent_ticket_mention_dashboard.png
-    :alt: Agent Ticket Mentions
+.. figure:: images/agent_ticket_mention_dashboard.png
+    :alt: Image agent_ticket_mention_dashboard
+
+    My Mentions list with the tickets in which the agent was mentioned.
 
 **You can filter between:**
 

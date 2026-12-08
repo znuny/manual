@@ -8,8 +8,10 @@ View Escalated Tickets
 
 Select *Escalation View* from the *Ticket* navigation menu.
 
-.. image:: images/escalation_view.png
-    :alt: Ticket Escalation View Image
+.. figure:: images/escalation_view.png
+    :alt: Image escalation_view
+
+    Ticket Escalation View with the tickets that escalate today.
 
 Filter all tickets which are going to escalate by:
 

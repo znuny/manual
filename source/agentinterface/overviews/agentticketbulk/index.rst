@@ -21,8 +21,10 @@ A bulk action performs changes to ticket data for all selected tickets.
 
 Selecting tickets can be done by using the checkbox on the left side of the list of tickets. There is a select-all box at the top of each page.
 
-.. image:: images/overview_bulk_some_selected.png
-    :alt: Bulk Action
+.. figure:: images/overview_bulk_some_selected.png
+    :alt: Image overview_bulk_some_selected
+
+    Ticket list with several tickets selected for a bulk action.
 
 Tickets must be lockable for the user. To lock a ticket, the user must have RW permissions in the queue and, the ticket must be unlocked.
 

@@ -8,8 +8,10 @@ My Locked Tickets
 
 Select the :fa:`lock` in the navigation toolbar to see a list of your locked tickets.
 
-.. image:: images/lock_screen.png
-    :alt: Locked Tickets Screen Image
+.. figure:: images/lock_screen.png
+    :alt: Image lock_screen
+
+    My Locked Tickets with the tickets the agent has locked.
 
 You may further filter tickets by:
 
