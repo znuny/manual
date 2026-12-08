@@ -14,6 +14,8 @@ Do this by selecting *Resend* in the :ref:`article menu <PageNavigation ticketvi
 
 Resending an e-mail after hard failure opens the :ref:`agent ticket compose <PageNavigation ticketviews_agentticketcompose>` screen with all previous data. Make changes as necessary and click send.
 
+If the recipient has to change, the address book icon next to *To*, *Cc* or *Bcc* opens the :ref:`customer user address book <PageNavigation ticketviews_agentcustomeruseraddressbook>`.
+
 .. note::
 
     A warning appears before a hard failure happens. The amount of retries is configurable. Contact your administrator for more information.

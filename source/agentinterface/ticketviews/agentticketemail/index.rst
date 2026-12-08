@@ -11,6 +11,8 @@ Create a new ticket when contacting a customer user. This may be used independen
 .. image:: images/agent_ticket_email.png
     :alt: Agent Ticket Email Image
 
+Use the address book icon next to *To*, *Cc* or *Bcc* to search for customer users and add them as recipients, see the :ref:`customer user address book <PageNavigation ticketviews_agentcustomeruseraddressbook>`.
+
 .. important::
 
     Configuration will differ heavily here based on your system configurations.

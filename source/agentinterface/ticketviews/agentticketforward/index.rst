@@ -13,6 +13,8 @@ Do this by clicking *Forward* in the :ref:`article menu <PageNavigation ticketvi
 .. image:: images/agent_ticket_forward.png
     :alt: Agent Ticket Forward Image
 
+Use the address book icon next to *To*, *Cc* or *Bcc* to find the recipients, see the :ref:`customer user address book <PageNavigation ticketviews_agentcustomeruseraddressbook>`.
+
 .. note:: 
 
     The forwarded mail contains all attachments and inline images.

@@ -27,6 +27,8 @@ The "To:" field may, in some cases, not automatically populate. Some examples ar
 
 The "To:" field would be empty in any of the above cases.
 
+To add recipients to *To*, *Cc* or *Bcc*, use the address book icon next to the field, see the :ref:`customer user address book <PageNavigation ticketviews_agentcustomeruseraddressbook>`.
+
 Two system configurations are important here:
 
 Ticket::Frontend::ComposeAddCustomerAddress

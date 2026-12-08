@@ -13,6 +13,8 @@ It's possible to compose a new mail out of the current ticket. Do this by select
 
     Email outbound screen with recipient, subject and the signature of the queue.
 
+Use the address book icon next to *To*, *Cc* or *Bcc* to find the recipients, see the :ref:`customer user address book <PageNavigation ticketviews_agentcustomeruseraddressbook>`.
+
 .. note::
 
     This action is not to be confused with answering a communication. It's used to contact someone other than the ticket's customer user. Therefore you must add a recipient, subject, text, and any attachments. There are no inclusions from previous communications.

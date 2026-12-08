@@ -88,7 +88,7 @@ To access the full screen editor, click on the full screen icon in the toolbar. 
 .. _PageNavigation_agentinterface_ticketviews_agentticketactioncommon_mentions:
 
 Mention Someone
-~~~~~~~~~~~~~~~
+---------------
 
 In the CKEditor, it's now possible to mention a single or group of users. Unlike notifying a user via a note or putting yourself on a watch list, a user or group can be mentioned inline.
 
@@ -114,7 +114,7 @@ All those receiving a text body with a mention will have a ``mailto:`` link to d
 .. _PageNavigation ticketviews_agentticketactioncommon_snippet:
 
 Use a Snippet
-~~~~~~~~~~~~~
+-------------
 
 In order to trigger a text snippet, just prefix your text with `##` and type at least three characters. If a match is found in the text, name, or comment of a configured snippet, you can select if from the list. This applies the snippet in-line. You can add as many snippets as desired. They are also combinable with text templates.
 
@@ -189,6 +189,103 @@ Adding A Customer User At Creation
     :alt: Customer User Add At Create
 
 Everywhere you create a ticket it's possible to search for a customer from all data sources. Additionally, if you look at the options link, directly above the editor, you can choose to select a customer user from the database, or add a customer user to a writeable back-end when creating a ticket. When you have added a or selected the customer user, the user will automatically be added to the ticket and the popup will disappear.
+
+.. _PageNavigation ticketviews_agentcustomeruseraddressbook:
+
+Customer User Address Book
+**************************
+
+The address book searches all customer user backends and adds the customer users you pick to the *To*, *Cc* or *Bcc* field of the screen you came from. Use it when you do not remember the exact name or address, or when a message goes to several customer users at once.
+
+Open the address book
+=====================
+
+The address book is not a screen of its own. It opens in a dialog from the address book icon at the right edge of a recipient field. The icon appears on these screens:
+
+- :doc:`/agentinterface/ticketviews/agentticketemail/index`
+- :doc:`/agentinterface/ticketviews/agentticketcompose/index`
+- :doc:`/agentinterface/ticketviews/agentticketforward/index`
+- :doc:`/agentinterface/ticketviews/agentticketemailoutbound/index`
+- :doc:`/agentinterface/ticketviews/agentticketemailresend/index`
+
+Each recipient field has its own icon, so the dialog knows where to put the result. The dialog text names the field, for example *Search for recipients and add the results as 'To'*.
+
+.. image:: images/address_book_button.png
+    :alt: Image address_book_button
+
+The new phone ticket screen has no address book icon.
+
+Search for customer users
+=========================
+
+1. Click the address book icon next to *To*, *Cc* or *Bcc*.
+2. Enter a value in one or more of the filters under *Filters in use*. The default filters are *Firstname*, *Lastname*, *Username*, *Email* and *CustomerID*. Use ``*`` as a wildcard, for example ``*e*`` for every value that contains an e.
+3. To search by another attribute, select it under *Additional filters*. It is added to *Filters in use*. Attributes marked *(Customer)* belong to the customer company of the customer user, such as the company name or city. Click the cross next to a filter to remove it.
+4. Click *Search*.
+
+.. image:: images/address_book_search.png
+    :alt: Image address_book_search
+
+A search without any value shows the message *Please enter at least one search value or * to find anything.* The search covers every configured customer user backend, so users from a database and from LDAP appear in the same list.
+
+Search templates
+================
+
+Filter combinations that you use often can be saved as a template.
+
+1. Enter the filters.
+2. Click *Create New* under *Templates*, type a name and click *Add*.
+
+The template appears in the *Search template* list. Selecting it fills in the saved filters, and *Delete* removes it. Templates belong to the agent who created them.
+
+Select recipients
+=================
+
+The result list shows one customer user per row. Click a column title to sort by it, and click *Change search options* to return to the filters.
+
+1. Select the customer users with the checkboxes. The checkbox in the table header selects all rows. The selection is kept when you move between result pages.
+2. Click the button at the bottom, which reads *Insert selected customer user(s) into the "To:" field* and shows the number of selected users.
+
+.. image:: images/address_book_results.png
+    :alt: Image address_book_results
+
+The dialog closes and the customer users are added to the field.
+
+.. image:: images/address_book_inserted.png
+    :alt: Image address_book_inserted
+
+If the *To* field was empty, the first customer user becomes the customer of the ticket, and the customer information in the sidebar shows this person.
+
+Customer users that are already in a recipient field of the screen are greyed out in the result list and cannot be selected again.
+
+.. image:: images/address_book_already_selected.png
+    :alt: Image address_book_already_selected
+
+Configuration
+=============
+
+Access
+------
+
+The screen is registered in ``Frontend::Module###AgentCustomerUserAddressBook``. Its ``Group`` and ``GroupRo`` lists are empty by default, so every agent can use it. Invalidate the setting to remove the address book icon from all screens.
+
+Search, filters and columns
+---------------------------
+
+Three settings control the dialog. Each has one entry per recipient type, and ``Email`` is the type used by the screens listed above.
+
+``CustomerUser::Frontend::AgentCustomerUserAddressBook###SearchParameters``
+    ``SearchLimit`` is the maximum number of customer users a search returns (default 10000). ``SortBy::Default`` and ``Order::Default`` set the first sort order, by default ``UserLogin`` and ``Up``. ``CustomerTicketTextField`` names the customer user attribute that is written into the recipient field. The default ``UserMailString`` inserts name and email address.
+
+``CustomerUser::Frontend::AgentCustomerUserAddressBook###DefaultFields``
+    The filters shown under *Filters in use* when the dialog opens. Use the attribute names of the customer user backend, and add the prefix ``CustomerCompany_`` for customer company attributes.
+
+``CustomerUser::Frontend::AgentCustomerUserAddressBook###ShowColumns``
+    The columns of the result list, in order. The default is ``UserFirstname``, ``UserLastname``, ``UserLogin``, ``UserEmail`` and ``UserCustomerID``.
+
+If one of the three settings has no entry for the recipient type, the dialog shows an error and asks you to contact the administrator.
+
+Since Znuny 7.5.1, customer users who are already selected in the ticket screen no longer show up as selectable in the address book.
 
 Pop-up Windows
 **************
