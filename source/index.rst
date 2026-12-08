@@ -40,6 +40,7 @@ Table of Contents
    console/index
    itsmfeatures/index
    annexes/index
+   cookbook/index
    glossary/index
 
 
