@@ -11,8 +11,10 @@ Assign a new owner to the ticket. Choose from anyone with *owner* or *rw* permis
 
 Select *Owner* under *People* in the :ref:`ticket menu <PageNavigation ticketviews_agentticketzoom_ticketmenu>`.
 
-.. image:: images/agent_ticket_owner.png
-    :alt: Agent Ticket Owner Screen Image
+.. figure:: images/agent_ticket_owner.png
+    :alt: Image agent_ticket_owner
+
+    Change owner screen with the new owner and an article.
 
 .. note::
 

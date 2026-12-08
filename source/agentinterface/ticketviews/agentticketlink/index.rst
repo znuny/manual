@@ -13,8 +13,10 @@ Add A Link
 
 Here you'll see a list of ticket meeting your search criteria.
 
-.. image:: images/add_link.png
-    :alt: Add A Link Screen
+.. figure:: images/add_link.png
+    :alt: Image add_link
+
+    Search for a ticket to link and select the link type.
 
 .. versionadded:: 6.4
 
@@ -53,10 +55,14 @@ Remove A Link
 
 Removing a link can also be performed from the same menu by clicking on the *manage existing links* tab in the link screen.
 
-.. image:: images/manage_links.png
-    :alt: Manage Links Image
+.. figure:: images/manage_links.png
+    :alt: Image manage_links
+
+    Manage existing links with the linked tickets and their link type.
 
 Additionally, in the ticket zoom, links can be deleted using the delete icon. This requires additional configuration ``LinkObject::ViewMode`` must be set to Complex.
 
-.. image:: images/view_mode_complex.png
-    :alt: Complex Link Table
+.. figure:: images/view_mode_complex.png
+    :alt: Image view_mode_complex
+
+    Linked tickets in the ticket zoom with the complex link table.

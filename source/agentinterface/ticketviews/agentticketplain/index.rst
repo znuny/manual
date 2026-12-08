@@ -10,5 +10,7 @@ If activated, it's possible to view and download the plain text of an email comm
 
 You will then see something similar to this.
 
-.. image:: images/agent_ticket_plain.png
-    :alt: Agent Ticket Plain Image
+.. figure:: images/agent_ticket_plain.png
+    :alt: Image agent_ticket_plain
+
+    Plain text view of an email with its headers.

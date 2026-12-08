@@ -11,8 +11,10 @@ When selecting an article of type email, it's possible to redirect (bounce) this
 Select *Bounce* in the :ref:`article menu <PageNavigation ticketviews_agentticketzoom_articlemenu>` of an email communication.
 
 
-.. image:: images/agent_ticket_bounce.png
-    :alt: Agent Ticket Bounce Image
+.. figure:: images/agent_ticket_bounce.png
+    :alt: Image agent_ticket_bounce
+
+    Bounce screen with the address to bounce the email to.
 
 .. note::
 

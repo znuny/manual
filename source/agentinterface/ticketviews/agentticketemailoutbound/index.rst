@@ -8,8 +8,10 @@ Compose a New Mail
 
 It's possible to compose a new mail out of the current ticket. Do this by selecting *E-Mail Outbound* under *Communication* in the :ref:`ticket menu <PageNavigation ticketviews_agentticketzoom_ticketmenu>`.
 
-.. image:: images/agent_ticket_email_outbound.png
-    :alt: Email Ticket Outbound Image
+.. figure:: images/agent_ticket_email_outbound.png
+    :alt: Image agent_ticket_email_outbound
+
+    Email outbound screen with recipient, subject and the signature of the queue.
 
 .. note::
 

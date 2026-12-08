@@ -20,5 +20,7 @@ Collapse all of the history entries as seen below.
 
 Additionally, you can filter for specific terms found in the history.
 
-.. image:: images/agent_ticket_history_filter.png
-    :alt: Agent Ticket History Image
+.. figure:: images/agent_ticket_history_filter.png
+    :alt: Image agent_ticket_history_filter
+
+    Ticket history filtered for the term "lock".
