@@ -77,6 +77,41 @@ to delete it. Rules take effect after saving the calendar.
 .. image:: images/calendar_ticket_appointments.jpg
    :alt: Calendar edit form — Ticket Appointments rule
 
+Public Calendar URL
+*******************
+
+Every calendar can be subscribed to from an external calendar application
+such as Thunderbird, Outlook or a phone calendar. Znuny provides the
+calendar as an iCal (``.ics``) feed on a public URL that works without
+logging in to Znuny.
+
+The overview lists two icons for each calendar:
+
+- **Download** (cloud icon) downloads the calendar as an ``.ics`` file once.
+- **URL** (clipboard icon) copies the public URL to the clipboard. Paste
+  it into the subscription dialog of the calendar application to keep it
+  up to date.
+
+.. image:: images/calendar_public_url.png
+   :alt: Image calendar_public_url
+
+The URL has this form:
+
+.. code-block:: text
+
+   https://znuny.example.com/znuny/public.pl?Action=PublicCalendar&CalendarID=1&User=jdoe&Token=04102f3a73e2d52dc9b2ef467180f743
+
+It contains the calendar, the login of the agent who copied it and a token
+that Znuny calculates from that login and a secret stored with the
+calendar. The token is the only protection: anyone who has the complete
+URL can read all appointments of the calendar, no matter which permission
+group the calendar has. The same icon is available to every agent in the
+Calendar Overview, see :doc:`/agentinterface/calendarscreens/overview/index`.
+
+The URL stops working when the calendar is set to invalid, when the agent
+whose login is in the URL is set to invalid, or when the token does not
+match. Znuny then shows an error page instead of the calendar.
+
 Importing and Exporting Calendar Configurations
 *************************************************
 

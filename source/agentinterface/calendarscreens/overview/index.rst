@@ -48,6 +48,16 @@ Filter the list of available calendars.
 
 By selecting or deactivating the checkbox, you can view the calendar appointments, or hide them.
 
+Subscribing To A Calendar
+=========================
+
+Each calendar in the list has a URL icon. Click it to copy the public iCal URL of the calendar, then add it as a subscription in your calendar application (for example Thunderbird, Outlook or a phone). The subscription shows the appointments of the calendar and updates itself.
+
+.. image:: images/calendar_url_button.png
+    :alt: Image calendar_url_button
+
+The URL contains your login. If you share it, anyone who has it can read the calendar without logging in. For details see :doc:`/admin/calendar/manage`.
+
 Editing Appointments
 ********************
 
