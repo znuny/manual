@@ -106,8 +106,10 @@ This will result in the user *sbeasley*, or in the second example all users of t
 
 All those receiving a text body with a mention will have a ``mailto:`` link to directly contact the mentioned person via e-mail.
 
-.. image:: images/mentions_animation.gif
-    :alt: Animated GIF Mention Function
+.. figure:: images/mentions_animation.gif
+    :alt: Image mentions_animation
+
+    Mentioning a user and a group in the text editor.
 
 .. _PageNavigation ticketviews_agentticketactioncommon_snippet:
 
@@ -118,8 +120,10 @@ In order to trigger a text snippet, just prefix your text with `##` and type at 
 
 Snippets are available on a queue-by-queue basis. You may therefore not have a snippet available for use.
 
-.. image:: images/snippet_animation.gif
-    :alt: Snippet Usage Animation
+.. figure:: images/snippet_animation.gif
+    :alt: Image snippet_animation
+
+    Inserting a snippet with ## in the text editor.
 
 State Options
 *************
@@ -168,8 +172,10 @@ Accounting Time
 It's possible to enter time units in all screens where composing an article. These time units can be a positive or negative number, which will increase or decrease the total time accounted
 on the ticket respectively.
 
-.. image:: images/ArticleAdvancedTimeUnit.png
-    :alt: AdvancedTimeUnit Screenshot
+.. figure:: images/ArticleAdvancedTimeUnit.png
+    :alt: Image ArticleAdvancedTimeUnit
+
+    Article form with the time units selected from dropdown lists for hours, minutes and seconds.
 
 Instead of the default text field, you can now select units from a configurable dropdown list of options.
 Selectable units are defined system-wide by the system administrator.

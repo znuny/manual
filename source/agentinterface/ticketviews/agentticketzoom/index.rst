@@ -109,7 +109,10 @@ Common options
 
 * Mark - Mark a communication important.
 
-.. image:: images/article_tree_important.png
+.. figure:: images/article_tree_important.png
+    :alt: Image article_tree_important
+
+    Article overview with an article marked as important.
 
 * Print - Print the selected article.
 * Split - Create a new ticket based upon the currently selected article. You can create a new phone, email, or process ticket directly from any article.
@@ -222,8 +225,10 @@ Customer User
 
 Shows information about the customer user and customer.
 
-.. image:: images/customer_data_widget.png
-    :alt: Customer Data Widget Image
+.. figure:: images/customer_data_widget.png
+    :alt: Image customer_data_widget
+
+    Customer Information widget.
 
 Link Object
 ===========
@@ -259,8 +264,10 @@ Mentions
 
 A list of users which are mentioned in this ticket are visible. Users on the mention list can be removed by the owner or responsible of the ticket.
 
-.. image:: images/agent_ticket_mention_widget.png
-    :alt: Mention Data Widget Image
+.. figure:: images/agent_ticket_mention_widget.png
+    :alt: Image agent_ticket_mention_widget
+
+    Mentions widget with the mentioned agents.
 
 .. versionadded:: 7.3.1
 

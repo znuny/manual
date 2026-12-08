@@ -10,8 +10,10 @@ Printing a ticket is performed by selecting *Print* in the :ref:`ticket menu <Pa
 
 The result is a PDF of all ticket articles and ticket information without inline images.
 
-.. image:: images/example_print.png
-    :alt: Example Ticket Print Image
+.. figure:: images/example_print.png
+    :alt: Image example_print
+
+    First page of a printed ticket.
 
 .. note::
 
