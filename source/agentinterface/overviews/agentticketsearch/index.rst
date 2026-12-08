@@ -8,8 +8,10 @@ Search Results
 
 The search results are displayed as seen below.
 
-.. image:: images/agent_ticket_search_results.png
-    :alt: Agent Ticket Search Results Image
+.. figure:: images/agent_ticket_search_results.png
+    :alt: Image agent_ticket_search_results
+
+    Search results for open tickets in the Service Desk queues.
 
 Use the *Change search options (last-search)* to modify the search options.
 

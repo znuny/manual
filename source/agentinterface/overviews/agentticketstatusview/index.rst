@@ -8,8 +8,10 @@ View by Status
 
 Select *Status View* from the *Ticket* navigation menu, use the :fa:`list-ol` toolbar icon if configured.
 
-.. image:: images/agent_status_view.png
-    :alt: Ticket Escalation View Image
+.. figure:: images/agent_status_view.png
+    :alt: Image agent_status_view
+
+    Status view with the open tickets.
 
 .. note::
 

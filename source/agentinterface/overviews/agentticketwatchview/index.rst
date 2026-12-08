@@ -10,8 +10,10 @@ Access this view by clicking on the :fa:`eye` in the navigation toolbar.
 
 See ::ref:`Locked View <PageNavigation agentinterface_overviews_agentticketlockview>` for filter details.
 
-.. image:: images/agent_watcher_view.png
-    :alt: Watcher View Image
+.. figure:: images/agent_watcher_view.png
+    :alt: Image agent_watcher_view
+
+    My Watched Tickets with the tickets the agent watches.
 
 
 Read access is granted to the user on all tickets in this list, regardless of their queue. This option is often used to override queue permissions and give users access to individual tickets of a queue.

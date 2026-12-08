@@ -13,8 +13,10 @@ Select *Service View* from the *Ticket* navigation menu, use the :fa:`wrench` to
     The icon will only appear if you've selected services under *My Services* in the user preferences screen.
 
 
-.. image:: images/agent_service_view.png
-    :alt: Ticket Service View Image
+.. figure:: images/agent_service_view.png
+    :alt: Image agent_service_view
+
+    Service view with the tickets of the services selected under My Services.
 
 .. note::
 
