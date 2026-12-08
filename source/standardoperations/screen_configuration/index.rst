@@ -11,6 +11,11 @@ Navigate to Admin -> System Configuration. Here you will find a list of all the 
 
 Frontend => Agent => View => TicketFreeText
 
+.. figure:: images/screen_setting_required_lock.png
+   :alt: Image screen_setting_required_lock
+
+   A screen setting in System Configuration, here the lock requirement of the free text screen.
+
 The screens which share common settings are:
 
 - **AgentTicketClose** - :ref:`pagenavigation ticketviews_agentticketactionclose` 

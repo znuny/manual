@@ -9,6 +9,11 @@ Create a Configuration Item
 
 To add a **Configuration Item (CI)** in Znuny, follow these steps:
 
+.. figure:: images/ci_add_form.png
+   :alt: Image ci_add_form
+
+   The form for a new Configuration Item of the class Hardware.
+
 1. Click **Add Configuration Item**.
 2. Choose a **CI Class** from the available options:
 

@@ -22,6 +22,11 @@ Create a Response
 
 To create an auto response.
 
+.. figure:: images/auto_response_add.png
+   :alt: Image auto_response_add
+
+   The Add Auto Response screen with a response for new tickets.
+
 1. Navigate to Admin
 2. Filter for or scroll to Auto Responses
 3. Click Add Auto Response

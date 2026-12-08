@@ -20,6 +20,11 @@ The settings for SMTP are configured in the system configuration.
 
 Configure the following settings:
 
+.. figure:: images/smtp_sendmail_module.png
+   :alt: Image smtp_sendmail_module
+
+   The SendmailModule setting in System Configuration.
+
 
 * ``SendmailModule``: Set this to `Kernel::System::Email::SMTP` to enable SMTP. (SMTPS or SMTPTLS based on your requirements)
 * ``SendmailModule::AuthUser``: The username for SMTP authentication.

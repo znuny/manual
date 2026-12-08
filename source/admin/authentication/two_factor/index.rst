@@ -34,6 +34,11 @@ Step 1: Enable the Two-Factor Module
 3. Keep the value ``Kernel::System::Auth::TwoFactor::GoogleAuthenticator``, tick **Enabled** and save.
 4. Deploy the change.
 
+.. figure:: images/two_factor_module_setting.png
+   :alt: Image two_factor_module_setting
+
+   The AuthTwoFactorModule setting in System Configuration.
+
 The agent login page now shows an additional field, **2 Factor Token**.
 
 .. note::

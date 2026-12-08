@@ -28,6 +28,11 @@ It is possible to administer PGP or S/MIME keys and certificates in the administ
 PGP
 ***
 
+.. figure:: images/pgp_management.png
+   :alt: Image pgp_management
+
+   The PGP management screen while PGP support is disabled.
+
 Pretty Good Privacy (PGP) is an encryption program that provides cryptographic privacy and authentication for data communication. PGP is used for signing, encrypting, and decrypting texts, e-mails, etc.
 
 .. important::
@@ -78,6 +83,11 @@ Once uploaded, you can download the keys by clicking on their ID. Additionally, 
 
 S/MIME
 ******
+
+.. figure:: images/smime_management.png
+   :alt: Image smime_management
+
+   The S/MIME management screen while S/MIME support is disabled.
 
 S/MIME (Secure/Multipurpose Internet Mail Extensions) is a standard for public key encryption and signing of MIME data. S/MIME is on an IETF standards track and defined in a number of documents.
 

@@ -9,6 +9,11 @@ Add New Configuration Item Classes
 
 In **Znuny ITSM**, **Configuration Item (CI) Classes** are managed through the **General Catalog**. This approach allows for centralized management of various categorizations used across the system. Here's how you can add a new CI Class:
 
+.. figure:: images/general_catalog_ci_classes.png
+   :alt: Image general_catalog_ci_classes
+
+   The Configuration Item classes in the General Catalog.
+
 1. Access the General Catalog
 
   - **Log in** to Znuny as an **Administrator**.

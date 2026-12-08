@@ -15,6 +15,11 @@ Znuny stores the article data in one of two locations
 In smaller and new systems, the database will be the preferred location due to speed, flexibility, ease of use and backup purposes.
 As time and usage progresses, you may decide to change to the file system.
 
+.. figure:: images/article_storage_setting.png
+   :alt: Image article_storage_setting
+
+   The article storage setting in System Configuration.
+
 Migrate to the Filesystem
 *************************
 

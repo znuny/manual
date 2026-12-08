@@ -9,6 +9,11 @@ Adding a Team (Queue)
 
 Queues hold the tickets of a team and, together with groups and roles, decide who can access them. See :doc:`/concepts/queues/index`. Create the group and roles first, see :doc:`/admin/usermanagement/groups/index` and :doc:`/admin/usermanagement/roles/index`. Then create the queue:
 
+.. figure:: images/queue_add.png
+   :alt: Image queue_add
+
+   The Add Queue screen.
+
 1. Go to Admin > Queues and click *Add Queue*.
 2. Set a name. It must not contain ``::``.
 3. Assign a parent queue (optional). The queue is then named ``Parent::Child``.
