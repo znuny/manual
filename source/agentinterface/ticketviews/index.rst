@@ -45,4 +45,5 @@ Available Screens
    agentticketsearch/index
    agentticketwatcher/index
    ticketmention/index
+   agentsplitselection/index
    agentticketzoom/index

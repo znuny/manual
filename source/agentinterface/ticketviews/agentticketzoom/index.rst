@@ -116,6 +116,7 @@ Common options
 
 * Print - Print the selected article.
 * Split - Create a new ticket based upon the currently selected article. You can create a new phone, email, or process ticket directly from any article.
+  See :doc:`/agentinterface/ticketviews/agentsplitselection/index`.
 
 .. note::
 
