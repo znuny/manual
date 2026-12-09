@@ -2,6 +2,8 @@
    :description: Znuny LTS 7.5.1 release notes — security fixes, SAML admin module, integrated attachment preview, encrypted configuration secrets, queue and service navigation layouts, renamed OTRS identifiers and developer information, released 25 November 2026.
    :keywords: znuny 7.5.1, znuny lts 7.5, znuny release notes, znuny changelog, 7.5.1 fixes, znuny lts release, znuny update 7.5.1, znuny security fixes
 
+.. _PageNavigation releases_7_5_1_index:
+
 Znuny LTS 7.5.1
 ###############
 

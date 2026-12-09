@@ -24,7 +24,7 @@ Preparations
 
   Check if every add-on you are using is available for version 7.5 **before** you continue. Add-ons for Znuny 7.3 or older versions are not compatible with Znuny 7.5 and need to be updated. Ask the **vendor** of the add-on when in doubt.
 
-Check the following changes in Znuny LTS 7.5 before you update. See the :doc:`release notes </releases/7_5_1/index>` for all changes.
+Check the following changes in Znuny LTS 7.5 before you update. See the release notes of :doc:`Znuny LTS 7.5.1 </releases/7_5_1/index>` and :doc:`Znuny LTS 7.5.2 </releases/7_5_2/index>` for all changes.
 
 - **SAML authentication:** If you use SAML, Net::SAML2 0.89 or higher is required, and assertion signatures are now verified against the configured IdP certificate. Make sure ``AuthModule::SAML::IdPCACert`` (agents) and ``Customer::AuthModule::SAML::IdPCACert`` (customers) are set correctly.
 - **Session cookie names:** The default session cookie names change to ``ZnunyAgentInterface`` and ``ZnunyCustomerInterface``. Unchanged values of ``SessionName`` and ``CustomerPanelSessionName`` are migrated automatically. If a reverse proxy, load balancer or single sign-on setup refers to the old names ``OTRSAgentInterface`` or ``OTRSCustomerInterface``, adjust it.
@@ -99,7 +99,7 @@ You can find the correct URL for your RPM at https://www.znuny.org/releases.
 .. code-block:: bash
 
 	# Update to Znuny 7.5
-	dnf update -y https://download.znuny.org/releases/RPMS/rhel/7/znuny-7.5.1-01.noarch.rpm
+	dnf update -y https://download.znuny.org/releases/RPMS/rhel/7/znuny-7.5.2-01.noarch.rpm
 
 	# Check for missing modules and add required modules and install at least **required** modules.
 	/opt/znuny/bin/znuny.CheckModules.pl --all
@@ -115,37 +115,37 @@ The installation from source takes more steps. If there are more file to restore
 
   # Download latest Znuny 7.5
   cd /opt
-  wget https://download.znuny.org/releases/znuny-7.5.1.tar.gz
+  wget https://download.znuny.org/releases/znuny-7.5.2.tar.gz
 
   # Optional: verify the checksum of the downloaded version
-  curl -LO https://download.znuny.org/releases/znuny-7.5.1.tar.gz.sha256
-  sha256sum -c znuny-7.5.1.tar.gz.sha256
+  curl -LO https://download.znuny.org/releases/znuny-7.5.2.tar.gz.sha256
+  sha256sum -c znuny-7.5.2.tar.gz.sha256
 
   # Optional: verify the GPG signature for the downloaded version,
   # the import is only required once
   curl -LO https://download.znuny.org/znuny-release-key.asc
   gpg --import znuny-release-key.asc
-  curl -LO https://download.znuny.org/releases/znuny-7.5.1.tar.gz.asc
-  gpg --verify znuny-7.5.1.tar.gz.asc znuny-7.5.1.tar.gz
+  curl -LO https://download.znuny.org/releases/znuny-7.5.2.tar.gz.asc
+  gpg --verify znuny-7.5.2.tar.gz.asc znuny-7.5.2.tar.gz
 
   # Extract
-  tar xfz znuny-7.5.1.tar.gz
+  tar xfz znuny-7.5.2.tar.gz
 
   # Set permissions
-  /opt/znuny-7.5.1/bin/znuny.SetPermissions.pl
+  /opt/znuny-7.5.2/bin/znuny.SetPermissions.pl
 
   # Restore Kernel/Config.pm, articles, etc.
-  cp -a /opt/znuny/Kernel/Config.pm /opt/znuny-7.5.1/Kernel/
-  mv /opt/znuny/var/article/* /opt/znuny-7.5.1/var/article/
+  cp -a /opt/znuny/Kernel/Config.pm /opt/znuny-7.5.2/Kernel/
+  mv /opt/znuny/var/article/* /opt/znuny-7.5.2/var/article/
 
   # Restore dotfiles from the homedir to the new directory
-  for f in $(find -L /opt/znuny -maxdepth 1 -type f -name .\* -not -name \*.dist); do cp -av "$f" /opt/znuny-7.5.1/; done
+  for f in $(find -L /opt/znuny -maxdepth 1 -type f -name .\* -not -name \*.dist); do cp -av "$f" /opt/znuny-7.5.2/; done
 
   # Restore modified and custom cron job
-  for f in $(find -L /opt/znuny/var/cron -maxdepth 1 -type f -name \* -not -name \*.dist); do cp -av "$f" /opt/znuny-7.5.1/var/cron/; done
+  for f in $(find -L /opt/znuny/var/cron -maxdepth 1 -type f -name \* -not -name \*.dist); do cp -av "$f" /opt/znuny-7.5.2/var/cron/; done
 
   # Create/overwrite a symlink
-  ln -snf /opt/znuny-7.5.1 /opt/znuny
+  ln -snf /opt/znuny-7.5.2 /opt/znuny
 
   # Check for missing modules and add **required** modules
   /opt/znuny/bin/znuny.CheckModules.pl --all

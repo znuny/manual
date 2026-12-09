@@ -24,4 +24,5 @@ Overview
 .. toctree::
    :maxdepth: 1
 
+   7_5_2/index
    7_5_1/index
